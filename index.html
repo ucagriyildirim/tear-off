@@ -1,0 +1,56 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tear-off: take one</title><meta name="description" content="Paper flyers for the web, with strips people can really tear off."><link rel="stylesheet" href="fonts/fonts.css"><style>
+:root{--board:#3F74A3;--line:#2C5680;--paint:#F4F7F2;--ink:#1c1a1a}
+*{box-sizing:border-box}
+body{margin:0;color:var(--paint);font:400 19px/1.5 "Courier Prime",monospace;overflow-x:hidden;background:
+ url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.09 .004' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .05 0 0 0 0 .13 0 0 0 0 .25 0 0 0 .9 -.33'/%3E%3C/filter%3E%3Crect width='600' height='600' filter='url(%23n)'/%3E%3C/svg%3E"),
+ repeating-linear-gradient(90deg,#0000 0 176px,#17324f 176px 179px,#ffffff2b 179px 181px),var(--board)}
+main{max-width:1180px;margin:0 auto;padding:0 30px}
+h1,h2{font-family:"Big Shoulders Stencil",sans-serif;font-weight:900;text-transform:uppercase;line-height:.88;margin:0;letter-spacing:-.005em}
+h1{font-size:clamp(84px,14vw,196px)}h2{font-size:clamp(52px,7vw,92px)}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:50px;align-items:center;padding:64px 0 90px}
+.hero p,.own p,.code p{max-width:27em;margin:26px 0 0}
+tear-off{filter:drop-shadow(0 10px 9px #0b1c2f66)}
+tear-off::before{content:"";position:absolute;z-index:1;top:-13px;left:50%;width:96px;height:28px;margin-left:-48px;background:#f2ead0c9;transform:rotate(-2deg)}
+.big{width:min(100%,410px);justify-self:center;transform:rotate(2.2deg);--strip:172px;--strip-font:400 15px/1.2 "Courier Prime",monospace}
+.big b{display:block;font:400 104px/.95 Anton;text-align:center;text-transform:uppercase}.big span{display:block;text-align:center;font:400 18px/1.35 "Courier Prime",monospace;margin-top:12px}.big svg{display:block;margin:10px auto 0;width:66%}
+.wall{display:grid;grid-template-columns:repeat(3,1fr);gap:52px;padding:0 0 110px;align-items:start}
+.wall>:nth-child(1){--paper:#F7EE57;transform:rotate(-2.4deg);--strip-font:400 18px/1.1 "Patrick Hand",cursive}
+.wall>:nth-child(2){--paper:#FF9FC4;transform:rotate(1.4deg) translateY(26px);--strip-font:400 19px/1.1 Anton}
+.wall>:nth-child(3){--paper:#A9EE9D;transform:rotate(-1deg) translateY(-6px);--strip-font:700 14px/1.2 "Courier Prime",monospace}
+.hand{font:400 27px/1.2 "Patrick Hand",cursive;margin:0}.hand strong{display:block;font-size:46px;line-height:1;margin-bottom:12px}
+.coffee{font:400 62px/1.22 Anton;text-align:center;text-transform:uppercase;margin:0}.coffee small{display:block;font:700 16px/1.35 "Courier Prime",monospace;text-transform:none;margin-top:14px}
+.type{font:400 17px/1.4 "Courier Prime",monospace;margin:0}.type strong{display:block;font-size:25px;line-height:1.15;margin-bottom:12px}
+.own{display:grid;grid-template-columns:1fr 400px;gap:70px;align-items:center;padding:0 0 110px}
+form{display:grid;gap:16px;margin-top:28px;max-width:470px}label{display:grid;gap:5px;font-weight:700}
+input,textarea{font:400 18px/1.4 "Courier Prime",monospace;padding:11px 13px;border:0;border-radius:3px;background:var(--paint);color:var(--ink);width:100%;resize:vertical}input:focus,textarea:focus{outline:4px solid #F7EE57}
+.papers{display:flex;gap:10px;border:0;padding:0;margin:0}.papers input{appearance:none;width:44px;height:44px;border-radius:3px;background:var(--c);cursor:pointer;padding:0}.papers input:checked{outline:4px solid var(--paint);outline-offset:3px}
+#mine{transform:rotate(1.6deg);--strip:160px;--strip-font:400 18px/1.1 "Patrick Hand",cursive}
+#mt{font:400 56px/1.24 Anton;text-transform:uppercase;overflow-wrap:anywhere;margin:0}#mb{font:400 25px/1.25 "Patrick Hand",cursive;margin:14px 0 0;white-space:pre-line;overflow-wrap:anywhere}
+pre{background:#132a42;border-radius:4px;padding:24px 26px;overflow:auto;font:400 17px/1.6 "Courier Prime",monospace;margin:26px 0 0}pre b{color:#F7EE57}
+.code{padding-bottom:110px}
+#note{position:fixed;z-index:20;left:50%;bottom:26px;transform:translate(-50%,90px);background:#132a42;color:var(--paint);padding:13px 22px;border-radius:4px;transition:transform .3s;max-width:92vw}#note.on{transform:translate(-50%,0)}
+@media(max-width:940px){main{padding:0 22px}.hero,.own{grid-template-columns:1fr;gap:54px}.hero{padding:40px 0 80px}.wall{grid-template-columns:1fr;max-width:380px;margin:0 auto;gap:64px}.wall>*{translate:0 0}.big{justify-self:center}#mine{max-width:400px}}
+@media(prefers-reduced-motion:reduce){#note{transition:none}}
+a{color:#F7EE57}</style></head><body><main>
+<section class="hero"><div><h1>Take one</h1><p>The flyers from the lamppost, now on web pages. Grab a strip and pull it down. What it says is copied for you.</p></div>
+<tear-off class="big" strips="8" taken="3,7" label="I saw the sock&#10;sock@example.com" value="sock@example.com"><b>Lost</b><svg viewBox="0 0 260 230" aria-hidden="true"><defs><pattern id="p" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><circle cx="3.5" cy="3.5" r="2.5" fill="#1c1a1a"/></pattern></defs><path id="k" d="M84 14h82v96c0 16 8 24 24 34l28 18c24 16 20 50-8 54-34 5-62-2-88-22-28-20-38-38-38-70Z" fill="url(#p)" stroke="#1c1a1a" stroke-width="6" stroke-linejoin="round"/><path d="M84 14h82v30H84Z" fill="#1c1a1a"/><path d="M84 66h82M84 84h82" stroke="#1c1a1a" stroke-width="9"/><path d="M212 160c-24 4-34 24-28 55l26 1c28-4 32-38 8-54Z" fill="#1c1a1a"/><path d="M100 160q-4-26 20-40" stroke="#fff" stroke-width="5" fill="none" stroke-dasharray="9 7"/></svg><span>One sock. Grey, left foot.<br>Last seen in the washing machine. Its partner is very upset.</span></tear-off></section>
+<section class="wall">
+<tear-off strips="7" taken="5" label="Chess&#10;with Sam" value="sam@example.com"><p class="hand"><strong>Chess partner wanted</strong>I don’t need to win. I never have. Tea is on me.</p></tear-off>
+<tear-off strips="6" taken="2" label="COFFEE10" value="COFFEE10"><p class="coffee">Free coffee<small>Tear off a code,<br>show it at the till.<br>All gone? Try tomorrow.</small></p></tear-off>
+<tear-off strips="7" taken="1,4" label="Kim, designer&#10;kim@example.com" value="kim@example.com"><p class="type"><strong>You just found a designer.</strong>Logos, sites, packaging. I answer quickly. I ran out of business cards, so take one of these.</p></tear-off></section>
+<section class="own"><div><h2>Hang your own</h2><form onsubmit="return false"><label>Title<input id="it" value="Dear neighbour" maxlength="40"></label><label>Message<textarea id="ib" rows="3" maxlength="180">I ran out of salt. If you have some, come to number 4. There is pie.</textarea></label><label>On the strips<input id="il" value="Number 4, pie" maxlength="34"></label>
+<fieldset class="papers" aria-label="Paper color"><input type="radio" name="c" value="#FFFFFF" style="--c:#fff" aria-label="White"><input type="radio" name="c" value="#F7EE57" style="--c:#F7EE57" aria-label="Yellow"><input type="radio" name="c" value="#FF9FC4" style="--c:#FF9FC4" aria-label="Pink"><input type="radio" name="c" value="#8FD8F5" style="--c:#8FD8F5" aria-label="Blue" checked></fieldset></form></div>
+<tear-off id="mine" strips="8" style="--paper:#8FD8F5"><p id="mt"></p><p id="mb"></p></tear-off></section>
+<section class="code"><h2>Put one on your site</h2><p>For contact details, discount codes or invitations. One file, nothing to install. <a href="https://github.com/ucagriyildirim/tear-off">Get it on GitHub</a></p><pre>&lt;script src="tear-off.js"&gt;&lt;/script&gt;
+
+&lt;<b>tear-off</b> strips="8" label="kim@example.com"&gt;
+  &lt;h2&gt;You just found a designer&lt;/h2&gt;
+&lt;/<b>tear-off</b>&gt;</pre></section></main><div id="note" role="status"></div>
+<script src="tear-off.js"></script><script>
+const $=i=>document.getElementById(i);let tm;
+const say=m=>{$('note').textContent=m;$('note').classList.add('on');clearTimeout(tm);tm=setTimeout(()=>$('note').classList.remove('on'),2400)};
+document.addEventListener('take',e=>say('You took: '+e.detail.value.replace(/\s+/g,' ')));
+document.addEventListener('empty',e=>{say('All gone. Hanging a new one.');setTimeout(()=>{e.target.removeAttribute('taken');e.target.reset()},900)});
+const draw=()=>{$('mt').textContent=$('it').value;$('mb').textContent=$('ib').value;if($('mine').getAttribute('label')!==$('il').value)$('mine').setAttribute('label',$('il').value)};
+['it','ib','il'].forEach(i=>$(i).oninput=draw);draw();document.querySelectorAll('[name=c]').forEach(r=>r.onchange=()=>$('mine').style.setProperty('--paper',r.value));
+</script></body></html>
